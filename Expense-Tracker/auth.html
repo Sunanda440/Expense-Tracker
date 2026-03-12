@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Expense Tracker</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f6f9;
+text-align:center;
+}
+
+.container{
+background:white;
+width:400px;
+margin:auto;
+margin-top:100px;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input{
+width:90%;
+padding:10px;
+margin:8px;
+}
+
+button{
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+margin:5px;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+.hidden{
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Smart Expense Tracker 💰</h1>
+
+<div id="home">
+
+<button onclick="showLogin()">Login</button>
+<button onclick="showSignup()">Sign Up</button>
+
+</div>
+
+<div id="login" class="hidden">
+
+<h2>Login</h2>
+
+<input type="text" id="loginUsername" placeholder="Username">
+<input type="password" id="loginPassword" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<br><br>
+
+<button onclick="goHome()">Back</button>
+
+</div>
+
+<div id="signup" class="hidden">
+
+<h2>Create Account</h2>
+
+<input type="text" id="signupUsername" placeholder="Username">
+<input type="password" id="signupPassword" placeholder="Password">
+
+<button onclick="signup()">Sign Up</button>
+
+<br><br>
+
+<button onclick="goHome()">Back</button>
+
+</div>
+
+</div>
+
+     <script src="auth.js"></script>
+</body>
+</html>
